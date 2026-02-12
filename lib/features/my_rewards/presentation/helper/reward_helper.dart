@@ -1,0 +1,1 @@
+enum RewardStatus {received,ready,credit,debit,failed}

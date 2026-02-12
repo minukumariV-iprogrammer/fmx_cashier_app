@@ -1,0 +1,3 @@
+class GenericRequestModel {
+  GenericRequestModel();
+}

@@ -1,0 +1,73 @@
+class AppAssets{
+  static const String topBanner = 'assets/images/top_banner_bg1.webp';
+
+  //service provider category
+  static const String electrician = 'assets/images/category/electrician.webp';
+  static const String carpenter = 'assets/images/category/carpenter.webp';
+  static const String more = 'assets/images/category/more.webp';
+  static const String more_image = 'assets/images/more_image.webp';
+  static const String cleaning = 'assets/images/category/cleaning.webp';
+  static const String pestControl = 'assets/images/category/pest_control.webp';
+  static const String homeAppliances = 'assets/images/category/home_appliances.webp';
+  static const String kitchenCleaning = 'assets/images/category/kitchen_cleaning.webp';
+  static const String plumber = 'assets/images/category/plumber.webp';
+  static const String driver = 'assets/images/driver.webp';
+  static const String quickHelp = 'assets/images/quick _help.webp';
+  static const String saloon = 'assets/images/saloon _at_home.webp';
+  static const String homePainting = 'assets/images/home_painting.webp';
+  static const String call = 'assets/images/call.webp';
+  static const String giftBox = 'assets/images/gift_box.webp';
+  static const String empty = 'assets/images/empty.webp';
+  static const String noImage = 'assets/images/no_image.webp';
+  static const String referralBg = 'assets/images/referral_bg.webp';
+  static const String referralCoins = 'assets/images/referral_coins.webp';
+  static const String coupon = 'assets/images/coupon.webp';
+  static const String giftBoxEvent = 'assets/images/gift-box.webp';
+  static const String luckyWinner = 'assets/images/lucky_winner.webp';
+  static String faydaCoupons = 'assets/images/fayda_coupons.webp';
+  static String couponsList = 'assets/images/coupons_list.webp';
+  static String claimed = 'assets/images/claimed.webp';
+  static String couponsBackground = 'assets/images/coupons_bg.webp';
+  static String topBannerBg = 'assets/images/top_banner_bg.webp';
+  static String coinEarn = 'assets/images/coin_earn.webp';
+  static String coinShop = 'assets/images/coin_shop.webp';
+  static String coinSpin = 'assets/images/coin_spin.webp';
+  static String earnedMoney = 'assets/images/earned_cash.webp';
+  static String rewardReceived = 'assets/images/reward_received.webp';
+  static String myRewardDialogImage = 'assets/images/my_reward_dialog.webp';
+}
+class AppIcons{
+  static const String backArrow = 'assets/images/arrow-left.webp';
+  static const String briefCase = 'assets/images/briefcase.webp';
+  static const String clock = 'assets/images/clock.webp';
+  static const String moneyBill = 'assets/images/money-bill-trend-up.webp';
+  static const String shareNodes = 'assets/images/share-nodes.webp';
+  static const String locationDot = 'assets/images/location-dot.webp';
+  static const String verifiedCheck= 'assets/images/verified.webp';
+  static const String edit= 'assets/images/edit.webp';
+  static const String eye= 'assets/icon/eye.webp';
+  static const String dropDownGrey= 'assets/icon/dropdown_grey.webp';
+  static const String calendarGrey= 'assets/icon/calendar_grey.webp';
+  static const String download= 'assets/icon/download.webp';
+  static const String phone= 'assets/icon/phone.webp';
+  static const String instagram= 'assets/icon/instagram.webp';
+  static const String facebook= 'assets/icon/facebook.webp';
+  static const String whatsApp= 'assets/icon/whatsapp.webp';
+  static const String youtube= 'assets/icon/youtube.webp';
+  static const String email= 'assets/icon/email.webp';
+  static const String successfulOnboard= 'assets/icon/successful_onboard.webp';
+  static const String pendingInvites= 'assets/icon/pending_invites.webp';
+  static const String earnedCash= 'assets/icon/earned_cash.webp';
+  static const String shareReferral= 'assets/icon/share_referral.webp';
+  static const String friendCashBack= 'assets/icon/friends_cashback.webp';
+  static const String getCashBack= 'assets/icon/get_cashback.webp';
+  static const String shop= 'assets/icon/shop.webp';
+  static const String copy= 'assets/icon/copy.webp';
+  static const String qrScan= 'assets/icon/qr_scan.webp';
+  static const String crown= 'assets/icon/crown.webp';
+  static const String giftIcon= 'assets/icon/gift_icon.webp';
+  static const String unclaimed= 'assets/icon/unclaimed.webp';
+  static const String won= 'assets/icon/won.webp';
+  static const String filter= 'assets/icon/filter.webp';
+  static const String enkash_logo= 'assets/icon/enkash_logo.webp';
+}

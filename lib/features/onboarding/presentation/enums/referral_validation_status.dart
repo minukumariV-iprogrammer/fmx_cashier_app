@@ -1,0 +1,1 @@
+enum ReferralValidationStatus { initial, loading, valid, invalid, apiError }
